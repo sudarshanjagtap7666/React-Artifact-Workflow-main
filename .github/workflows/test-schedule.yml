@@ -1,0 +1,9 @@
+name: Manual WorkFlow
+on:
+    workflow_dispatch:
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Test Debug
+              run: echo "Manual Workflow Run"
